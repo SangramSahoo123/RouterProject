@@ -1,0 +1,30 @@
+.custom-header-css {
+    background: #fff !important;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px !important;
+    padding: 14px 0px !important;
+}
+
+.socialIcons {
+    gap: 12px;
+    display: flex;
+}
+
+.icon {
+    color: #fff;
+    font-size: 1.1rem;
+    background: #2499d6;
+    /* padding: 10px 10px; */
+    border-radius: 50%;
+    transition: 0.3s;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon:hover {
+    background: #fff;
+    color: #2499d6;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
